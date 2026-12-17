@@ -22,22 +22,24 @@ function Detail({ project, showFlow = true }: { project: Project; showFlow?: boo
 
       <TechStack tech={project.tech} />
 
-      <div>
-        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-faint">
-          What I built
-        </p>
-        <ul className="space-y-1.5">
-          {project.built.map((b) => (
-            <li key={b} className="flex gap-2.5 text-sm leading-relaxed text-muted">
-              <span
-                className="mt-2 h-1 w-1 shrink-0 rounded-full bg-copper"
-                aria-hidden="true"
-              />
-              {b}
-            </li>
-          ))}
-        </ul>
-      </div>
+      {project.showBuilt !== false && (
+        <div>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-faint">
+            What I built
+          </p>
+          <ul className="space-y-1.5">
+            {project.built.map((b) => (
+              <li key={b} className="flex gap-2.5 text-sm leading-relaxed text-muted">
+                <span
+                  className="mt-2 h-1 w-1 shrink-0 rounded-full bg-copper"
+                  aria-hidden="true"
+                />
+                {b}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {showFlow && (
         <div>

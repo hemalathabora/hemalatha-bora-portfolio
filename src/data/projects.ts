@@ -6,6 +6,7 @@ export type Project = {
   description: string
   tech: string[]
   built: string[]
+  showBuilt?: boolean
   flow: string[]
   image: string
   imageAlt: string
@@ -111,7 +112,7 @@ export const projects: Project[] = [
 
   {
     id: "fake-job-detector",
-    index: "04",
+    index: "06",
     title: "Fake Job Posting Detector",
     subtitle: "NLP-Based Fraud Detection",
     description:
@@ -150,7 +151,7 @@ export const projects: Project[] = [
 
   {
     id: "rescue-nexus",
-    index: "05",
+    index: "04",
     title: "Rescue Nexus",
     subtitle: "Real-Time Disaster Response Platform",
     description:
@@ -180,7 +181,7 @@ export const projects: Project[] = [
 
   {
     id: "smarttailor",
-    index: "06",
+    index: "07",
     title: "SmartTailor",
     subtitle: "Digitally Augmented Tailoring Workflow",
     description:
@@ -210,7 +211,7 @@ export const projects: Project[] = [
 
   {
     id: "instant-blood-donor",
-    index: "07",
+    index: "08",
     title: "Instant Blood Donor",
     subtitle: "Emergency Blood Donor Finder",
     description:
@@ -239,7 +240,7 @@ export const projects: Project[] = [
 
   {
     id: "weather-forecast",
-    index: "08",
+    index: "09",
     title: "Weather Forecasting",
     subtitle: "ML-Powered Weather Prediction",
     description:
@@ -271,5 +272,41 @@ export const projects: Project[] = [
     liveUrl: "",
     githubUrl: "https://github.com/hemalathabora/Weather_Forecast",
     layout: "grid",
+  },
+
+  {
+    id: "negomind",
+    index: "05",
+    title: "NegoMind",
+    subtitle: "AI-Driven Multi-Agent Negotiation Training & Simulation",
+    description:
+      "A negotiation training platform for simulating multi-round discussions between AI agents or people and AI. It evaluates offers against numeric constraints, tracks concessions, detects deadlocks, and reports outcomes.",
+    tech: [
+      "React 19",
+      "FastAPI",
+      "Python",
+      "Gemini / OpenAI",
+      "SQLAlchemy",
+      "Pydantic",
+    ],
+    built: [
+      "Dual-mode reasoning with Gemini/OpenAI models or a deterministic rule engine",
+      "Multi-variable trade-off evaluation against negotiation constraints",
+      "Interactive practice mode with role-aware concession telemetry",
+      "Multi-round simulations with deadlock detection and outcome reports",
+    ],
+    showBuilt: false,
+    flow: [
+      "Choose Roles",
+      "Set Constraints",
+      "Negotiate",
+      "Track Concessions",
+      "Analyze Outcome",
+    ],
+    image: "https://www.pon.harvard.edu/wp-content/uploads/images/posts/iStock-1460653450.jpg",
+    imageAlt: "Negotiation discussion for the NegoMind training platform",
+    liveUrl: "https://negomind-ai.vercel.app/",
+    githubUrl: "https://github.com/hemalathabora/Infosys-AI-Negotiation",
+    layout: "feature",
   },
 ]
